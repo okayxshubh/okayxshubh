@@ -4,10 +4,9 @@
 
 # Heyaa, I am Shubham ⚡
 
-### Android • Linux • Part-Time Developer
-
+### Development (Sometimes)
+### Android • Linux 
 > Enjoys Android, Linux, and making things work eventually.
-> Development (sometimes)
 
 I have a proven track record of building simple yet reliable native Android applications for various Himachal Pradesh Government departments.
 
