@@ -2,11 +2,12 @@
   <img src="assets/okayxshubh.png" width="110" />
 </p>
 
-# Heyaa, I'm Shubham ⚡
+# Heyaa, I am Shubham ⚡
 
 ### Android • Linux • Part-Time Developer
 
 > Enjoys Android, Linux, and making things work eventually.
+> Development (sometimes)
 
 I have a proven track record of building simple yet reliable native Android applications for various Himachal Pradesh Government departments.
 
@@ -32,7 +33,7 @@ Trying 10 different things simultaneously and studying somewhere in between.
 
 | System | Tools |
 |---|---|
-| Zorin OS 18 | IntelliJ IDEA |
+| Fedora KDE Plasma | IntelliJ IDEA |
 | GNOME | VS Code |
 | Linux | Git & Terminal |
 
@@ -64,7 +65,8 @@ Trying 10 different things simultaneously and studying somewhere in between.
 <p align="left">
 
 <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
-<img src="https://img.shields.io/badge/Zorin_OS-15A6F0?style=for-the-badge&logo=zorin&logoColor=white" />
+<img src="https://img.shields.io/badge/Fedora_Linux-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" />
+<img src="https://img.shields.io/badge/KDE_Plasma-1D99F3?style=for-the-badge&logo=kde&logoColor=white" />
 <img src="https://img.shields.io/badge/GNOME-4A86CF?style=for-the-badge&logo=gnome&logoColor=white" />
 <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
 
@@ -105,4 +107,4 @@ Trying 10 different things simultaneously and studying somewhere in between.
 ```txt
 - Keep it simple, it stays fast
 - Being humble takes away nothing
-- Shipping > polishing forever
+- Shipping > Polishing forever
