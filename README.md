@@ -76,7 +76,7 @@ Trying 10 different things simultaneously and studying somewhere in between.
 
 <p align="left">
 
-<a href="https://discord.gg/okayxshubhhh">
+<a href="https://discord.gg/okayxshubh">
   <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
 
